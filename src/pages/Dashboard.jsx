@@ -49,7 +49,7 @@ export default function Dashboard() {
             {[
               { label:"Reports",        value: data?.totalReports ?? 0, sub:"Total uploaded",       color:"text-brand-600",   bg:"bg-brand-50",   d:"M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" },
               { label:"Vitals",         value: data?.totalVitals  ?? 0, sub:"Readings recorded",    color:"text-emerald-600", bg:"bg-emerald-50", d:"M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" },
-              { label:"AI Analysis",    value:"Active",                 sub:"Gemini 1.5 Flash",     color:"text-violet-600",  bg:"bg-violet-50",  d:"M13 10V3L4 14h7v7l9-11h-7z" },
+              { label:"AI Analysis",    value:"Active",                 sub:"generative Ai",     color:"text-violet-600",  bg:"bg-violet-50",  d:"M13 10V3L4 14h7v7l9-11h-7z" },
             ].map(s => (
               <div key={s.label} className="bg-white border border-slate-200 rounded-2xl p-5 hover:shadow-sm transition-shadow">
                 <div className={`w-9 h-9 ${s.bg} rounded-xl flex items-center justify-center mb-3`}>
@@ -72,7 +72,7 @@ export default function Dashboard() {
                 { label:"Upload Report",  desc:"Add a new report",      path:"/upload",  color:"bg-brand-600 hover:bg-brand-700 text-white" },
                 { label:"View Reports",   desc:"See all analyses",       path:"/reports", color:"bg-white hover:bg-slate-50 text-slate-700 border border-slate-200" },
                 { label:"Add Vital",      desc:"Log a health reading",   path:"/vitals",  color:"bg-white hover:bg-slate-50 text-slate-700 border border-slate-200" },
-                { label:"Ask AI",         desc:"Chat about your health", path:"/chat",    color:"bg-white hover:bg-slate-50 text-slate-700 border border-slate-200" },
+                // { label:"Ask AI",         desc:"Chat about your health", path:"/chat",    color:"bg-white hover:bg-slate-50 text-slate-700 border border-slate-200" },
               ].map(a => (
                 <button key={a.path} onClick={() => navigate(a.path)}
                   className={`flex flex-col items-start p-4 rounded-2xl transition-all hover:-translate-y-0.5 hover:shadow-md text-left ${a.color}`}>

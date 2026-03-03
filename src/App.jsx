@@ -9,7 +9,7 @@ import UploadReport from "./pages/UploadReport";
 import ReportHistory from "./pages/ReportHistory";
 import ReportDetail from "./pages/ReportDetail";
 import Vitals from "./pages/Vital";
-import Chat from "./pages/Chat";
+// import Chat from "./pages/Chat";
 
 export default function App() {
   return (
@@ -26,7 +26,7 @@ export default function App() {
           <Route path="/reports" element={<ProtectedRoute><ReportHistory /></ProtectedRoute>} />
           <Route path="/reports/:fileId" element={<ProtectedRoute><ReportDetail /></ProtectedRoute>} />
           <Route path="/vitals" element={<ProtectedRoute><Vitals /></ProtectedRoute>} />
-          <Route path="/chat" element={<ProtectedRoute><Chat /></ProtectedRoute>} />
+          {/* <Route path="/chat" element={<ProtectedRoute><Chat /></ProtectedRoute>} /> */}
 
           {/* Default */}
           <Route path="*" element={<Navigate to="/dashboard" replace />} />

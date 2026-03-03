@@ -8,7 +8,7 @@ const links = [
   { to: "/reports",   icon: "🧬", label: "Reports"   },
   { to: "/upload",    icon: "📤", label: "Upload"    },
   { to: "/vitals",    icon: "📊", label: "Vitals"    },
-  { to: "/chat",      icon: "💬", label: "AI Chat"   },
+//   { to: "/chat",      icon: "💬", label: "AI Chat"   },
 ];
 
 export default function Navbar({ title = "HealthMate" }) {
